@@ -1,0 +1,61 @@
+{
+  "seed": 28,
+  "nodes": 3,
+  "clients": 1,
+  "duration": 1050570,
+  "bug": "localRead",
+  "ops": [
+    {
+      "at": 600000,
+      "client": 0,
+      "key": 0,
+      "action": {
+        "type": "put",
+        "value": 9
+      }
+    },
+    {
+      "at": 672877,
+      "client": 0,
+      "key": 0,
+      "action": {
+        "type": "put",
+        "value": 10
+      }
+    },
+    {
+      "at": 675224,
+      "client": 0,
+      "key": 0,
+      "action": {
+        "type": "get"
+      }
+    }
+  ],
+  "faults": [
+    {
+      "at": 690000,
+      "until": 700000,
+      "kind": {
+        "type": "crash",
+        "node": 1
+      }
+    },
+    {
+      "at": 723998,
+      "until": 1043413,
+      "kind": {
+        "type": "pause",
+        "node": 2
+      }
+    },
+    {
+      "at": 925567,
+      "until": 953737,
+      "kind": {
+        "type": "pause",
+        "node": 1
+      }
+    }
+  ]
+}

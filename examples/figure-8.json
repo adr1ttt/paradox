@@ -1,0 +1,211 @@
+{
+  "seed": 7000001619,
+  "nodes": 3,
+  "clients": 3,
+  "duration": 3543392,
+  "bug": "commitOldTerm",
+  "ops": [
+    {
+      "at": 700000,
+      "client": 2,
+      "key": 0,
+      "action": {
+        "type": "put",
+        "value": 11
+      }
+    },
+    {
+      "at": 895019,
+      "client": 2,
+      "key": 0,
+      "action": {
+        "type": "get"
+      }
+    },
+    {
+      "at": 1430000,
+      "client": 1,
+      "key": 0,
+      "action": {
+        "type": "get"
+      }
+    },
+    {
+      "at": 1867469,
+      "client": 2,
+      "key": 0,
+      "action": {
+        "type": "get"
+      }
+    }
+  ],
+  "faults": [
+    {
+      "at": 205946,
+      "until": 2092784,
+      "kind": {
+        "type": "clock",
+        "node": 0,
+        "permille": 1500
+      }
+    },
+    {
+      "at": 916894,
+      "until": 2794608,
+      "kind": {
+        "type": "clock",
+        "node": 2,
+        "permille": 2000
+      }
+    },
+    {
+      "at": 1060000,
+      "until": 1380000,
+      "kind": {
+        "type": "partition",
+        "side": [
+          0
+        ]
+      }
+    },
+    {
+      "at": 1448125,
+      "until": 1570000,
+      "kind": {
+        "type": "partition",
+        "side": [
+          1
+        ]
+      }
+    },
+    {
+      "at": 1502664,
+      "until": 1568289,
+      "kind": {
+        "type": "partition",
+        "side": [
+          0
+        ]
+      }
+    },
+    {
+      "at": 1615314,
+      "until": 2066488,
+      "kind": {
+        "type": "partition",
+        "side": [
+          2
+        ]
+      }
+    },
+    {
+      "at": 1770585,
+      "until": 2058118,
+      "kind": {
+        "type": "partition",
+        "side": [
+          0
+        ]
+      }
+    },
+    {
+      "at": 2111039,
+      "until": 2517071,
+      "kind": {
+        "type": "partition",
+        "side": [
+          1
+        ]
+      }
+    },
+    {
+      "at": 2111789,
+      "until": 2545789,
+      "kind": {
+        "type": "partition",
+        "side": [
+          2
+        ]
+      }
+    },
+    {
+      "at": 2567398,
+      "until": 2968025,
+      "kind": {
+        "type": "partition",
+        "side": [
+          1
+        ]
+      }
+    },
+    {
+      "at": 2569148,
+      "until": 2906436,
+      "kind": {
+        "type": "partition",
+        "side": [
+          2
+        ]
+      }
+    },
+    {
+      "at": 2940000,
+      "until": 3060000,
+      "kind": {
+        "type": "partition",
+        "side": [
+          2
+        ]
+      }
+    },
+    {
+      "at": 3000039,
+      "until": 3263414,
+      "kind": {
+        "type": "partition",
+        "side": [
+          0
+        ]
+      }
+    },
+    {
+      "at": 3073667,
+      "until": 3337167,
+      "kind": {
+        "type": "clock",
+        "node": 2,
+        "permille": 400
+      }
+    },
+    {
+      "at": 3211040,
+      "until": 3259040,
+      "kind": {
+        "type": "partition",
+        "side": [
+          1
+        ]
+      }
+    },
+    {
+      "at": 3350000,
+      "until": 3508125,
+      "kind": {
+        "type": "partition",
+        "side": [
+          0
+        ]
+      }
+    },
+    {
+      "at": 3397039,
+      "until": 3502571,
+      "kind": {
+        "type": "partition",
+        "side": [
+          1
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "seed": 7000000738,
+  "nodes": 3,
+  "clients": 2,
+  "duration": 1068780,
+  "bug": "trustedLease",
+  "ops": [
+    {
+      "at": 800000,
+      "client": 1,
+      "key": 0,
+      "action": {
+        "type": "put",
+        "value": 7
+      }
+    },
+    {
+      "at": 1050000,
+      "client": 0,
+      "key": 0,
+      "action": {
+        "type": "get"
+      }
+    }
+  ],
+  "faults": [
+    {
+      "at": 455118,
+      "until": 1003983,
+      "kind": {
+        "type": "clock",
+        "node": 0,
+        "permille": 300
+      }
+    },
+    {
+      "at": 831693,
+      "until": 1004369,
+      "kind": {
+        "type": "partition",
+        "side": [
+          0
+        ]
+      }
+    }
+  ]
+}

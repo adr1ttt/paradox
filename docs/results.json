@@ -1,0 +1,253 @@
+{
+  "firstSeed": 5000000000,
+  "threads": 4,
+  "maxRunsPerHunt": 200000,
+  "bugs": [
+    {
+      "bug": "unsyncedVote",
+      "hunts": 25,
+      "found": 25,
+      "rules": [
+        [
+          "election safety",
+          25
+        ]
+      ],
+      "medianRuns": 4385,
+      "p90Runs": 13319,
+      "maxRuns": 28413,
+      "medianFindMs": 1559.716,
+      "medianEventsBefore": 66,
+      "medianEventsAfter": 7,
+      "medianShrinkRuns": 364,
+      "medianShrinkMs": 25.837
+    },
+    {
+      "bug": "ackBeforeSync",
+      "hunts": 25,
+      "found": 25,
+      "rules": [
+        [
+          "leader completeness",
+          25
+        ]
+      ],
+      "medianRuns": 56,
+      "p90Runs": 129,
+      "maxRuns": 181,
+      "medianFindMs": 19.439,
+      "medianEventsBefore": 70,
+      "medianEventsAfter": 6,
+      "medianShrinkRuns": 279,
+      "medianShrinkMs": 19.338
+    },
+    {
+      "bug": "staleLogVote",
+      "hunts": 25,
+      "found": 25,
+      "rules": [
+        [
+          "leader completeness",
+          25
+        ]
+      ],
+      "medianRuns": 1,
+      "p90Runs": 3,
+      "maxRuns": 5,
+      "medianFindMs": 0.315,
+      "medianEventsBefore": 65,
+      "medianEventsAfter": 2,
+      "medianShrinkRuns": 133,
+      "medianShrinkMs": 8.153
+    },
+    {
+      "bug": "commitOldTerm",
+      "hunts": 25,
+      "found": 25,
+      "rules": [
+        [
+          "leader completeness",
+          25
+        ]
+      ],
+      "medianRuns": 5547,
+      "p90Runs": 16143,
+      "maxRuns": 32796,
+      "medianFindMs": 1931.092,
+      "medianEventsBefore": 79,
+      "medianEventsAfter": 22,
+      "medianShrinkRuns": 937,
+      "medianShrinkMs": 142.754
+    },
+    {
+      "bug": "shortQuorum",
+      "hunts": 25,
+      "found": 25,
+      "rules": [
+        [
+          "leader completeness",
+          20
+        ],
+        [
+          "state machine safety",
+          5
+        ]
+      ],
+      "medianRuns": 4,
+      "p90Runs": 7,
+      "maxRuns": 8,
+      "medianFindMs": 0.967,
+      "medianEventsBefore": 59,
+      "medianEventsAfter": 3,
+      "medianShrinkRuns": 173,
+      "medianShrinkMs": 8.264
+    },
+    {
+      "bug": "keepConflict",
+      "hunts": 25,
+      "found": 25,
+      "rules": [
+        [
+          "state machine safety",
+          25
+        ]
+      ],
+      "medianRuns": 5,
+      "p90Runs": 12,
+      "maxRuns": 26,
+      "medianFindMs": 1.91,
+      "medianEventsBefore": 70,
+      "medianEventsAfter": 3,
+      "medianShrinkRuns": 219,
+      "medianShrinkMs": 21.803
+    },
+    {
+      "bug": "eagerTruncate",
+      "hunts": 25,
+      "found": 25,
+      "rules": [
+        [
+          "leader completeness",
+          24
+        ],
+        [
+          "state machine safety",
+          1
+        ]
+      ],
+      "medianRuns": 56,
+      "p90Runs": 200,
+      "maxRuns": 268,
+      "medianFindMs": 21.798,
+      "medianEventsBefore": 72,
+      "medianEventsAfter": 8,
+      "medianShrinkRuns": 321,
+      "medianShrinkMs": 32.577
+    },
+    {
+      "bug": "localRead",
+      "hunts": 25,
+      "found": 25,
+      "rules": [
+        [
+          "linearizability",
+          25
+        ]
+      ],
+      "medianRuns": 14,
+      "p90Runs": 51,
+      "maxRuns": 64,
+      "medianFindMs": 5.475,
+      "medianEventsBefore": 74,
+      "medianEventsAfter": 6,
+      "medianShrinkRuns": 248,
+      "medianShrinkMs": 32.864
+    },
+    {
+      "bug": "trustedLease",
+      "hunts": 25,
+      "found": 25,
+      "rules": [
+        [
+          "linearizability",
+          25
+        ]
+      ],
+      "medianRuns": 24676,
+      "p90Runs": 59367,
+      "maxRuns": 143095,
+      "medianFindMs": 8544.474,
+      "medianEventsBefore": 66,
+      "medianEventsAfter": 5,
+      "medianShrinkRuns": 222,
+      "medianShrinkMs": 15.827
+    },
+    {
+      "bug": "doubleApply",
+      "hunts": 25,
+      "found": 25,
+      "rules": [
+        [
+          "linearizability",
+          25
+        ]
+      ],
+      "medianRuns": 2,
+      "p90Runs": 9,
+      "maxRuns": 26,
+      "medianFindMs": 0.939,
+      "medianEventsBefore": 60,
+      "medianEventsAfter": 4,
+      "medianShrinkRuns": 179,
+      "medianShrinkMs": 16.104
+    },
+    {
+      "bug": "forgetfulSnapshot",
+      "hunts": 25,
+      "found": 25,
+      "rules": [
+        [
+          "linearizability",
+          25
+        ]
+      ],
+      "medianRuns": 221,
+      "p90Runs": 457,
+      "maxRuns": 759,
+      "medianFindMs": 77.145,
+      "medianEventsBefore": 71,
+      "medianEventsAfter": 14,
+      "medianShrinkRuns": 418,
+      "medianShrinkMs": 69.698
+    },
+    {
+      "bug": "blindCommit",
+      "hunts": 25,
+      "found": 25,
+      "rules": [
+        [
+          "state machine safety",
+          25
+        ]
+      ],
+      "medianRuns": 4,
+      "p90Runs": 12,
+      "maxRuns": 18,
+      "medianFindMs": 1.416,
+      "medianEventsBefore": 59,
+      "medianEventsAfter": 2,
+      "medianShrinkRuns": 137,
+      "medianShrinkMs": 9.646
+    }
+  ],
+  "clean": {
+    "runs": 1000000,
+    "violations": 0,
+    "firstFailingSeed": null,
+    "seconds": 94.723215468,
+    "runsPerSecond": 10557.07405053016,
+    "eventsPerSecond": 16932717.772253487,
+    "simulatedHours": 1665.1840246230556,
+    "speedup": 63286.095800539566
+  }
+}
